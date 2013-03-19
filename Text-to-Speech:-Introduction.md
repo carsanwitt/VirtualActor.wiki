@@ -19,4 +19,6 @@ There are also other systems like Articulatory synthesis (based on modelling voc
 
 [This presentation](http://emosamples.syntheticspeech.de/EmotionalTTS.pdf) summarizes the reasoning behind why we need and how we can make an emotive TTS system. It also illustrate the complexity behind speech synthesis.
 
+[The segmental structure of speech](http://www.ims.uni-stuttgart.de/phonetik/EGG/page3.htm#setting) gives a starting explanation of how speech is split in smaller units.
+
 [VocalTractLab](http://vocaltractlab.de) is an advanced software useful to understand the articulatory mechanics of speech and how that translates to speech synthesis.
