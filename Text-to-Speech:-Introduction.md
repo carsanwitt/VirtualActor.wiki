@@ -14,3 +14,9 @@ Concatenative synthesis consists of the concatenation of recorded segments. Thes
 Formant synthesis doesn't use prerecorded sound, instead modeling voice as a mathematical sum of sine waves defined through acoustic models (used in speech recognition to infer text from speech). According to Wikipedia, "Many systems based on formant synthesis technology generate artificial, robotic-sounding speech that would never be mistaken for human speech," but since they have "complete control of all aspects of the output speech, a wide variety of prosodies and intonations can be output, conveying not just questions and statements, but a variety of emotions and tones of voice."
 
 There are also other systems like Articulatory synthesis (based on modelling vocal and nasal articulations) and HMM-based synthesis (based on hidden Markov models.)
+
+## Links
+
+[This presentation](http://emosamples.syntheticspeech.de/EmotionalTTS.pdf) summarizes the reasoning behind why we need and how we can make an emotive TTS system. It also illustrate the complexity behind speech synthesis.
+
+[VocalTractLab](http://vocaltractlab.de) is an advanced software useful to understand the articulatory mechanics of speech and how that translates to speech synthesis.
