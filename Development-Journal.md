@@ -15,3 +15,8 @@ Week 4:
 
 Week 5:
 * Aggregate progress documentation and fill in wiki.
+* Settled on using MaryTTS local server and Java
+
+Week 6:
+* Set up working Java environment with MaryTTS source projects and first VirtualActor project.
+* Use default voice to read MaryXML formatted text (compatible with SSSML prosody control tags.)
