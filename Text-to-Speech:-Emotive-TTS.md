@@ -34,4 +34,4 @@ SSML `prosody` elements are better described in the [W3C documentation](http://w
 
 As described [here](http://www.ai.mit.edu/projects/sociable/expressive-speech.html) (and [here](http://www.acoustics.org/press/162nd/Patel_5aSCb.html)) and illustrated below, basic emotions can be mapped to certain prosody properties, like pitch, rate, and range.
 
-![http://www.ai.mit.edu/projects/sociable/images/vocal-affect-table-web.gif](emotions)
+![emotions](http://www.ai.mit.edu/projects/sociable/images/vocal-affect-table-web.gif)
