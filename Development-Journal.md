@@ -10,13 +10,17 @@ Week 3:
 * Further investigation of MaryTTS needed.
 
 Week 4:
-* Research and experiment with MaryTTS.
+* Research on MaryTTS, experiment with online demo.
 * Results are inconclusive... don't fully understand how it works yet.
 
 Week 5:
 * Aggregate progress documentation and fill in wiki.
-* Settled on using MaryTTS local server and Java
+* Settled on using MaryTTS local server and Java.
+* Continue research on SSML and EmotionML, but compatible with MaryTTS.
 
 Week 6:
 * Set up working Java environment with MaryTTS source projects and first VirtualActor project.
-* Use default voice to read MaryXML formatted text (compatible with SSSML prosody control tags.)
+* Use default voice to read MaryXML formatted text (compatible with SSML prosody control tags.)
+
+Easter Break:
+* Created [MaryXML demo](https://github.com/sinlab-semester-2013/VirtualActor/blob/master/maryxml-input/donquixotewindmills1.xml) using SSML prosody formatting and default MaryTTS voice. [Audio here](https://docs.google.com/file/d/0B6yjxGplNXSzY3phTXh3Z2s3ZHc/edit?usp=sharing).
