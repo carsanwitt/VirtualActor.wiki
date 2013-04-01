@@ -18,7 +18,3 @@ SSML allows for [prosody](http://en.wikipedia.org/wiki/Prosody_(linguistics)) co
 What is the key difference between these two standards? I'm not quite sure, but they seem to complement each other, as suggested by an [interesting presentation by commercial TTS vendor Loquendo](http://www.w3.org/2010/10/emotionml/slides/w3c_emotionML_workshop_Loquendo.pdf) on how to implement an emtion-aware reactive agent using EmotionML. It mentions how EmotionML could be embedded within SSML before being interpreted by a TTS system.
 
 SSML is not aimed at expressing emotion per se, but through prosody control, it can effectively simulate it.
-
-## DFKI Mary
-
-[Mary](http://mary.dfki.de/) is a german-developped TTS system. "MARY TTS supports German, British and American English, Telugu, Turkish, Russian and Italian; more languages are in preparation. MARY TTS comes with toolkits for quickly adding support for new languages and for building unit selection and HMM-based synthesis voices."
