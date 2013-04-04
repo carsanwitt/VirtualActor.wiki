@@ -24,3 +24,4 @@ Week 6:
 
 Easter Break:
 * Created [MaryXML demo](https://github.com/sinlab-semester-2013/VirtualActor/blob/master/maryxml-input/donquixotewindmills1.xml) using SSML prosody formatting and default MaryTTS voice. [Audio here](https://docs.google.com/file/d/0B6yjxGplNXSzY3phTXh3Z2s3ZHc/edit?usp=sharing).
+* Created simple tweet retrieving and read out loud functionality using the [Twitter4J](http://twitter4j.org/) Java library.
