@@ -32,6 +32,14 @@ SSML `prosody` elements are better described in the [W3C documentation](http://w
 
 ### Modeling Emotions
 
-As described [here](http://www.ai.mit.edu/projects/sociable/expressive-speech.html) (and [here](http://www.acoustics.org/press/162nd/Patel_5aSCb.html)) and illustrated below, basic emotions can be mapped to certain prosody properties, like pitch, rate, and range.
+As described [here](http://www.ai.mit.edu/projects/sociable/expressive-speech.html) (and [here](http://www.acoustics.org/press/162nd/Patel_5aSCb.html)) and illustrated below, basic emotions can be mapped to certain prosody properties, like pitch, rate, and range. These three are explicitly supported by SSML `prosody` properties, meaning they could be easily mapped to default values for specific emotional states like joy, anger, or sadness.
 
 ![emotions](http://www.ai.mit.edu/projects/sociable/images/vocal-affect-table-web.gif)
+
+## Natural Speech
+
+The difficulty of producing natural speech with TTS systems makes creating a virtual actor a very difficult task. But getting rid of the artificial sounds of such synthesized voices is not the only way to produce natural sounding speech. By using the `contour` property of `prosody` elements in SSML, one can add great variety to the synthesized speech, though only through pitch variation.
+
+Full texts can be formatted explicitly to obtain a desired reading style, but also by defining a few default contour shapes one could automatically add variation into dynamically generated speech. Determining the right contour shape for each sentence is not a trivial problem though.
+
+An example of an explicitly formatted text can be found in  [here](https://github.com/sinlab-semester-2013/VirtualActor/blob/master/maryxml-input/donquixotewindmills1.xml) and the audio output can be downloaded from [here](https://docs.google.com/file/d/0B6yjxGplNXSzY3phTXh3Z2s3ZHc/edit?usp=sharing).
