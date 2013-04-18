@@ -25,3 +25,14 @@ Week 6:
 Easter Break:
 * Created [MaryXML demo](https://github.com/sinlab-semester-2013/VirtualActor/blob/master/maryxml-input/donquixotewindmills1.xml) using SSML prosody formatting and default MaryTTS voice. [Audio here](https://docs.google.com/file/d/0B6yjxGplNXSzY3phTXh3Z2s3ZHc/edit?usp=sharing).
 * Created simple tweet retrieving and read out loud functionality using the [Twitter4J](http://twitter4j.org/) Java library.
+
+Week 7:
+* Set new goals:
+* 1. Design a "Director UI" for explicit prosody control
+* 2. Design a dynamic mode that would take in any source and apply prosody to it.
+* Decided to use Processing for the UI and OSC for communicating with external projects.
+
+Week 8:
+* Restructured application source code organisation.
+* Added Processing support to project source code, using UI library controlP5.
+* First review with Professor Huang.
