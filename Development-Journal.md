@@ -35,4 +35,7 @@ Week 7:
 Week 8:
 * Restructured application source code organisation.
 * Added Processing support to project source code, using UI library controlP5.
-* First review with Professor Huang.
+* First review with SINLAB/LDM.
+
+Week 9:
+* Initial Director UI development.
