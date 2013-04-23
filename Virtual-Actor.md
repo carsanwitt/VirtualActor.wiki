@@ -1,8 +1,9 @@
 # Virtual Actor
-Carlos Sanchez Witt.
-Master Semester Project, SINLAB/LDM, EPFL.
 
-The goal of this project is to build an emotive virtual actor through implementation of expressive voice synthesis and lip synced mouth animation.
+Carlos Sanchez Witt.
+Master Semester Project, SINLAB/LDM, EPFL, 2013.
+
+The aim of this project is to build an emotive virtual actor through implementation of expressive voice synthesis and lip synced mouth animation.
 
 The project is divided in three aspects:
 * Text input: the source of speech content, which can be existing literature (formatted for expressive reading), or a social channel with active participation (a Twitter feed for instance).
