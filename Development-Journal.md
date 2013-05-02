@@ -40,5 +40,7 @@ Week 8:
 Week 9:
 * Initial Director UI development:
 * Set up Processing component in Java Project (with some help from: [here](http://www.sebastianoliva.com/en/en/2010/05/using-a-processing-sketch-as-a-java-component/trackback/index.html))
+
+Week 10:
 * Created very rough UI using Processing library controlP5.
 * Created rough object oriented representation of an SSML document.
