@@ -34,8 +34,11 @@ Week 7:
 
 Week 8:
 * Restructured application source code organisation.
-* Added Processing support to project source code, using UI library controlP5.
+* Added Processing support to project source code.
 * First review with SINLAB/LDM.
 
 Week 9:
-* Initial Director UI development.
+* Initial Director UI development:
+* Set up Processing component in Java Project (with some help from: [here](http://www.sebastianoliva.com/en/en/2010/05/using-a-processing-sketch-as-a-java-component/trackback/index.html))
+* Created very rough UI using Processing library controlP5.
+* Created rough object oriented representation of an SSML document.
