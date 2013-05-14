@@ -23,14 +23,14 @@ Week 6:
 * Use default voice to read MaryXML formatted text (compatible with SSML prosody control tags.)
 
 Easter Break:
-* Created [MaryXML demo](https://github.com/sinlab-semester-2013/VirtualActor/blob/master/maryxml-input/donquixotewindmills1.xml) using SSML prosody formatting and default MaryTTS voice. [Audio here](https://docs.google.com/file/d/0B6yjxGplNXSzY3phTXh3Z2s3ZHc/edit?usp=sharing).
+* Created [MaryXML demo](https://github.com/sinlab-semester-2013/VirtualActor/blob/master/xml-input/maryxml_donquixotewindmills.xml) using SSML prosody formatting and default MaryTTS voice. [Audio here](https://docs.google.com/file/d/0B6yjxGplNXSzY3phTXh3Z2s3ZHc/edit?usp=sharing).
 * Created simple tweet retrieving and read out loud functionality using the [Twitter4J](http://twitter4j.org/) Java library.
 
 Week 7:
 * Set new goals:
 * 1. Design a "Director UI" for explicit prosody control
 * 2. Design a dynamic mode that would take in any source and apply prosody to it.
-* Decided to use Processing for the UI and OSC for communicating with external projects.
+* Decided to use Processing for the UI (and OSC for communicating with external projects.)
 
 Week 8:
 * Restructured application source code organisation.
@@ -42,7 +42,7 @@ Week 9:
   Set up Processing component in Java Project (with some help from: [here](http://www.sebastianoliva.com/en/en/2010/05/using-a-processing-sketch-as-a-java-component/trackback/index.html))
 
 Week 10:
-* Created very rough UI using Processing library controlP5.
+* Created very rough UI using Processing library [controlP5](http://www.sojamo.de/libraries/controlP5/).
 * Created rough object oriented representation of an SSML document.
 
 Week 11:
