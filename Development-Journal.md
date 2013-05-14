@@ -39,7 +39,7 @@ Week 8:
 
 Week 9:
 * Initial Director UI development:
-  Set up Processing component in Java Project (with some help from: [here](http://www.sebastianoliva.com/en/en/2010/05/using-a-processing-sketch-as-a-java-component/trackback/index.html))
+* Set up Processing component in Java Project (with some help from: [here](http://www.sebastianoliva.com/en/en/2010/05/using-a-processing-sketch-as-a-java-component/trackback/index.html))
 
 Week 10:
 * Created very rough UI using Processing library [controlP5](http://www.sojamo.de/libraries/controlP5/).
@@ -47,8 +47,8 @@ Week 10:
 
 Week 11:
 * Finished Director UI development:
-  Working prosody control for a single `prosody` element.
-  Audio and formatted SSML output (through console).
+* Working prosody control for a single `prosody` element.
+* Audio and formatted SSML output (through console).
 
 Week 12:
 * Second review with SINLAB/LDM.
