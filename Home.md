@@ -11,4 +11,4 @@ The project is divided in three aspects:
 * Video output: the visual mouth animation, synced to the audio, as a visual stimulus in place of a physical, real actor.
 
 
-![overview](http://uppix.net/f/0/f/11cfdc96464f45291331423be871c.png)
+![overview](http://uppix.net/1/d/6/ca4b25a078d171e901d5145e4e494.png)
