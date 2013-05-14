@@ -1,7 +1,7 @@
 # Virtual Actor
 
-Carlos Sanchez Witt.
-Master Semester Project, SINLAB/LDM, EPFL, 2013.
+**Carlos Sanchez Witt.**
+**Master Semester Project, SINLAB/LDM, EPFL, 2013.**
 
 ![overview](http://uppix.net/1/d/6/ca4b25a078d171e901d5145e4e494.png)
 
