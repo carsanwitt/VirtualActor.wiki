@@ -1,5 +1,7 @@
 # SSML
 
+[The Speech Synthesis Markup Language](http://www.w3.org/TR/speech-synthesis/) is used to decorate text with information on how best to render them in synthetic speech. Most notably, it allows full control of [prosody](http://en.wikipedia.org/wiki/Prosody_(linguistics)) (volume, rate of speech, pitch, pitch range and specific pitch variations) as further detailed in the [W3C website](http://www.w3.org/TR/speech-synthesis/#S3.2.4).
+
 SSML is not aimed at expressing emotion per se, but through prosody control, it can effectively simulate it. 
 
 ## Emotions and Prosody tags
