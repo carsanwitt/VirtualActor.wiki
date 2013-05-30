@@ -2,14 +2,14 @@ This project is based on SSML prosody which is explained in [[Text to Speech: SS
 
 # 1. Introduction
 
-## 1.1. What is Text-to-Speech?
+### 1.1. What is Text-to-Speech?
 
 "Speech synthesis is the artificial production of human speech". I recommend starting with the [Wikipedia Article on TTS](http://en.wikipedia.org/wiki/Text-To-Speech).
 Here's a nice simplified diagram of the TTS pipeline:
 
 ![tts](http://upload.wikimedia.org/wikipedia/commons/b/b5/TTS_System.svg)
 
-## 1.2. TTS Approaches
+### 1.2. TTS Approaches
 
 There are multiple technical approaches to speech synthesis. [According to Wikipedia](http://en.wikipedia.org/wiki/Text-To-Speech#Synthesizer_technologies), "The two primary technologies for generating synthetic speech waveforms are concatenative synthesis and formant synthesis. Each technology has strengths and weaknesses, and the intended uses of a synthesis system will typically determine which approach is used." Here I'll quickly explain how a few of them work.
 
