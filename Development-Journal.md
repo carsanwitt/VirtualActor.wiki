@@ -54,5 +54,13 @@ Week 12:
 * Second review with SINLAB/LDM.
 * Decided on future of project: further develop the Director UI into a more functional tool and demonstrate its usage in a meaningful example (recreate a real actor's performance.)
 
-Week 15:
-* Added [minim library for Processiong](http://code.compartmental.net/tools/minim/) to be able to display a waveform graph from an audio stream (with modified code from [here](https://forum.processing.org/topic/how-to-generate-a-simple-waveform-of-an-entire-sound-file))
+Week 13 & 14:
+* Sickness + end of semester = little progress
+
+Week 15 (post end of semester):
+* Added option to display a waveform graph from an audio stream (with modified code from [here](https://forum.processing.org/topic/how-to-generate-a-simple-waveform-of-an-entire-sound-file))
+* Added the [minim library for Processiong](http://code.compartmental.net/tools/minim/) with a few modifications as it was require to render the waveform.
+
+Week 16 & 17:
+* Added file load/save, support for multiple prosody elements, finalized UI.
+* Preparation of final video report.
