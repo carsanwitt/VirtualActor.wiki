@@ -64,3 +64,4 @@ Week 15 (post end of semester):
 Week 16 & 17:
 * Added file load/save, support for multiple prosody elements, finalized UI.
 * Preparation of final video report.
+* Added the final presentation [xml and audio files](https://github.com/sinlab-semester-2013/VirtualActor/tree/master/final-presentation-files) to repository.
