@@ -2,6 +2,10 @@ The Director UI is the main application interface.
 
 It can be accessed by launching the `VirtualDirector` class within the `directorui` package of the `VirtualActorJavaProject` project.
 
+## Concept
+
+![director ui sketch](http://uppix.net/MtBqFU.png)
+
 ## Appearance
 
 ![director ui screenshot](http://uppix.net/gHed40.jpg)
