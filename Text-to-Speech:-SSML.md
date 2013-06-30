@@ -8,6 +8,8 @@ SSML is not aimed at expressing emotion per se, but through prosody control, it 
 
 ### SSML Prosody
 
+![prosody 1](http://uppix.net/aNqspQ.png)
+
 SSML `prosody` elements are better described in the [W3C documentation](http://www.w3.org/TR/speech-synthesis/#edef_prosody). Here we'll focus on a few properties:
 
 * `pitch`: the base pitch of speech.
@@ -19,7 +21,7 @@ SSML `prosody` elements are better described in the [W3C documentation](http://w
 
 As described [here](http://www.ai.mit.edu/projects/sociable/expressive-speech.html) (and [here](http://www.acoustics.org/press/162nd/Patel_5aSCb.html)) and illustrated below, basic emotions can be mapped to certain prosody properties, like pitch, rate, and range. These three are explicitly supported by SSML `prosody` properties, meaning they could be easily mapped to default values for specific emotional states like joy, anger, or sadness.
 
-![emotions](http://www.ai.mit.edu/projects/sociable/images/vocal-affect-table-web.gif)
+![prosody 2](http://uppix.net/UeuWPu.png)
 
 ## Natural Speech
 
