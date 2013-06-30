@@ -7,6 +7,8 @@
 
 The aim of this project is to create a tool that mimics the emotive performance of an actor through expressive voice synthesis.
 
+![project concept](http://uppix.net/W4px3L.png)
+
 The project is composed mainly of the [[Director UI]], the main tool of the project which allows the user to direct the performance of the virtual actor through prosody control.
 
 ## Project Components
