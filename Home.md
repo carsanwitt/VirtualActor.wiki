@@ -1,4 +1,4 @@
-![overview](https://raw.githubusercontent.com/wiki/carsanwitt/VirtualActor/images/title_card.png)
+![overview](https://raw.githubusercontent.com/wiki/carsanwitt/VirtualActor/images/title_card.jpg)
 
 **Carlos Sanchez Witt.**   
 **Master Semester Project, SINLAB/LDM, EPFL, 2013.**
