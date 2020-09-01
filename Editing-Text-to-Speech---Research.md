@@ -7,7 +7,7 @@ This project is based on SSML prosody which is explained in [[Text to Speech - S
 "Speech synthesis is the artificial production of human speech". I recommend starting with the [Wikipedia Article on TTS](http://en.wikipedia.org/wiki/Text-To-Speech).
 Here's a nice simplified diagram of the TTS pipeline:
 
-![tts](/Images/TTS_System.svg)
+[[/Images/TTS%20System.svg|TTS System]]
 
 ### 1.2. TTS Approaches
 
