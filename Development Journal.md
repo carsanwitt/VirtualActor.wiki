@@ -59,7 +59,7 @@ Week 13 & 14:
 
 Week 15 (post end of semester):
 * Added option to display a waveform graph from an audio stream (with modified code from [here](https://forum.processing.org/topic/how-to-generate-a-simple-waveform-of-an-entire-sound-file))
-* Added the [minim library for Processiong](http://code.compartmental.net/tools/minim/) with a few modifications as it was require to render the waveform.
+* Added the [minim library for Processing](http://code.compartmental.net/tools/minim/) with a few modifications as it was require to render the waveform.
 
 Week 16 & 17:
 * Added file load/save, support for multiple prosody elements, finalized UI.

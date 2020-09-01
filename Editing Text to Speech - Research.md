@@ -17,7 +17,7 @@ There are multiple technical approaches to speech synthesis. [According to Wikip
 
 **Formant** synthesis doesn't use prerecorded sound, instead modeling voice as a mathematical sum of sine waves defined through acoustic models (used in speech recognition to infer text from speech). According to Wikipedia, "Many systems based on formant synthesis technology generate artificial, robotic-sounding speech that would never be mistaken for human speech," but they have "complete control of all aspects of the output speech, a wide variety of prosodies and intonations can be output, conveying not just questions and statements, but a variety of emotions and tones of voice."
 
-There are also other less used approaches like Articulatory synthesis (based on modelling vocal and nasal articulations) and HMM-based synthesis (based on hidden Markov models.)
+There are also other less used approaches like Articulatory synthesis (based on modeling vocal and nasal articulations) and HMM-based synthesis (based on hidden Markov models.)
 
 # 2. Standards for Emotive Speech Synthesis
 
@@ -33,7 +33,7 @@ The [EmotionML](http://www.w3.org/TR/emotionml) standard is defined as a markup 
 
 [The Speech Synthesis Markup Language](http://www.w3.org/TR/speech-synthesis/) is used to decorate text with information on how best to render them in synthetic speech. Most notably, it allows full control of [prosody](http://en.wikipedia.org/wiki/Prosody_(linguistics)) (volume, rate of speech, pitch, pitch range and specific pitch variations) as further detailed in the [W3C website](http://www.w3.org/TR/speech-synthesis/#S3.2.4).
 
-These two standards seem to complement each other, as suggested by an [interesting presentation by commercial TTS vendor Loquendo](http://www.w3.org/2010/10/emotionml/slides/w3c_emotionML_workshop_Loquendo.pdf) on how to implement an emtion-aware reactive agent using EmotionML. It mentions how EmotionML could be embedded within SSML before being interpreted by a TTS system.
+These two standards seem to complement each other, as suggested by an [interesting presentation by commercial TTS vendor Loquendo](http://www.w3.org/2010/10/emotionml/slides/w3c_emotionML_workshop_Loquendo.pdf) on how to implement an emotion-aware reactive agent using EmotionML. It mentions how EmotionML could be embedded within SSML before being interpreted by a TTS system.
 
 For the purpose of this project, I decided to use SSML as prosody control as it seemed to fit the requirements of creating an emotive performance.
 

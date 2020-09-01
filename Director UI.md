@@ -4,11 +4,11 @@ It can be accessed by launching the `VirtualDirector` class within the `director
 
 ## Concept
 
-![director ui sketch](http://uppix.net/MtBqFU.png)
+![director ui sketch](https://raw.githubusercontent.com/wiki/carsanwitt/VirtualActor/images/director_sketch.png)
 
 ## Appearance
 
-![director ui screenshot](http://uppix.net/gHed40.jpg)
+![director ui screenshot](https://raw.githubusercontent.com/wiki/carsanwitt/VirtualActor/images/directorUIscreen.jpg)
 
 ## Functionality
 
