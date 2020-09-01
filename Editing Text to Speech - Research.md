@@ -19,17 +19,17 @@ There are multiple technical approaches to speech synthesis. [According to Wikip
 
 There are also other less used approaches like Articulatory synthesis (based on modelling vocal and nasal articulations) and HMM-based synthesis (based on hidden Markov models.)
 
-#2. Standards for Emotive Speech Synthesis
+# 2. Standards for Emotive Speech Synthesis
 
 ### 2.1. Emotive TTS
 
-As a starting point for this project, I found [this presentation](http://emosamples.syntheticspeech.de/EmotionalTTS.pdf), which summarizes the reasoning behind why we might need and an emotive TTS system and how it would work. It also illustrate the complexity behind speech synthesis. Further reading led me to a few interesting standards which follow.
+As a starting point for this project, I found the presentation ["Emotional SpeechSynthesis, State of the art" by Felix Burkhardt](http://emosamples.syntheticspeech.de/EmotionalTTS.pdf), which summarizes the reasoning behind why we might need and an emotive TTS system and how it would work. It also illustrate the complexity behind speech synthesis. Further reading led me to a few interesting standards which follow.
 
-###2.2. EmotionML
+### 2.2. EmotionML
 
 The [EmotionML](http://www.w3.org/TR/emotionml) standard is defined as a markup language usable in many contexts to, for instance, generate "emotion-related system responses, which may involve [...] emotional prosody in synthetic speech". EmotionML required a voice engineered with emotional styles, it is thus not as flexible as one would expect.
 
-###2.3 SSML
+### 2.3 SSML
 
 [The Speech Synthesis Markup Language](http://www.w3.org/TR/speech-synthesis/) is used to decorate text with information on how best to render them in synthetic speech. Most notably, it allows full control of [prosody](http://en.wikipedia.org/wiki/Prosody_(linguistics)) (volume, rate of speech, pitch, pitch range and specific pitch variations) as further detailed in the [W3C website](http://www.w3.org/TR/speech-synthesis/#S3.2.4).
 
@@ -41,7 +41,7 @@ For the purpose of this project, I decided to use SSML as prosody control as it 
 
 [Wikipedia Article on Text to Speech](http://en.wikipedia.org/wiki/Text-To-Speech).
 
-[This presentation](http://emosamples.syntheticspeech.de/EmotionalTTS.pdf) summarizes the reasoning behind why we need and how we can make an emotive TTS system. It also illustrate the complexity behind speech synthesis.
+["Emotional SpeechSynthesis, State of the art" by Felix Burkhardt](http://emosamples.syntheticspeech.de/EmotionalTTS.pdf) summarizes the reasoning behind why we need an emotive TTS system and how we can make it. It also illustrate the complexity behind speech synthesis.
 
 [The segmental structure of speech](http://www.ims.uni-stuttgart.de/phonetik/EGG/page3.htm#setting) gives a starting explanation of how speech is split in smaller units.
 
