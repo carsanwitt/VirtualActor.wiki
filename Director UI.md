@@ -8,7 +8,7 @@ It can be accessed by launching the `VirtualDirector` class within the `director
 
 ## Appearance
 
-![director ui screenshot](https://raw.githubusercontent.com/wiki/carsanwitt/VirtualActor/images/directorUIscreen.jpg)
+![director ui screenshot](https://raw.githubusercontent.com/wiki/carsanwitt/VirtualActor/images/directorUIscreen.png)
 
 ## Functionality
 
